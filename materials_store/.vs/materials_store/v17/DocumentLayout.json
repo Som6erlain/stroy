@@ -1,0 +1,246 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\csharp\\STROY\\store\\materials_store\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{303713D4-7DB3-4521-A086-0D6BB9295793}|materials_store.csproj|e:\\csharp\\stroy\\store\\materials_store\\pages\\productspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{303713D4-7DB3-4521-A086-0D6BB9295793}|materials_store.csproj|solutionrelative:pages\\productspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303713D4-7DB3-4521-A086-0D6BB9295793}|materials_store.csproj|e:\\csharp\\stroy\\store\\materials_store\\pages\\createeditorderspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303713D4-7DB3-4521-A086-0D6BB9295793}|materials_store.csproj|solutionrelative:pages\\createeditorderspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303713D4-7DB3-4521-A086-0D6BB9295793}|materials_store.csproj|e:\\csharp\\stroy\\store\\materials_store\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303713D4-7DB3-4521-A086-0D6BB9295793}|materials_store.csproj|solutionrelative:loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303713D4-7DB3-4521-A086-0D6BB9295793}|materials_store.csproj|e:\\csharp\\stroy\\store\\materials_store\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303713D4-7DB3-4521-A086-0D6BB9295793}|materials_store.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303713D4-7DB3-4521-A086-0D6BB9295793}|materials_store.csproj|e:\\csharp\\stroy\\store\\materials_store\\pages\\productspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303713D4-7DB3-4521-A086-0D6BB9295793}|materials_store.csproj|solutionrelative:pages\\productspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303713D4-7DB3-4521-A086-0D6BB9295793}|materials_store.csproj|e:\\csharp\\stroy\\store\\materials_store\\pages\\orderspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303713D4-7DB3-4521-A086-0D6BB9295793}|materials_store.csproj|solutionrelative:pages\\orderspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303713D4-7DB3-4521-A086-0D6BB9295793}|materials_store.csproj|e:\\csharp\\stroy\\store\\materials_store\\pages\\createeditproductspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303713D4-7DB3-4521-A086-0D6BB9295793}|materials_store.csproj|solutionrelative:pages\\createeditproductspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303713D4-7DB3-4521-A086-0D6BB9295793}|materials_store.csproj|e:\\csharp\\stroy\\store\\materials_store\\pages\\orderspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{303713D4-7DB3-4521-A086-0D6BB9295793}|materials_store.csproj|solutionrelative:pages\\orderspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303713D4-7DB3-4521-A086-0D6BB9295793}|materials_store.csproj|e:\\csharp\\stroy\\store\\materials_store\\pages\\createeditproductspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{303713D4-7DB3-4521-A086-0D6BB9295793}|materials_store.csproj|solutionrelative:pages\\createeditproductspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303713D4-7DB3-4521-A086-0D6BB9295793}|materials_store.csproj|e:\\csharp\\stroy\\store\\materials_store\\helpers\\dbcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303713D4-7DB3-4521-A086-0D6BB9295793}|materials_store.csproj|solutionrelative:helpers\\dbcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303713D4-7DB3-4521-A086-0D6BB9295793}|materials_store.csproj|e:\\csharp\\stroy\\store\\materials_store\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{303713D4-7DB3-4521-A086-0D6BB9295793}|materials_store.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303713D4-7DB3-4521-A086-0D6BB9295793}|materials_store.csproj|e:\\csharp\\stroy\\store\\materials_store\\molels\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303713D4-7DB3-4521-A086-0D6BB9295793}|materials_store.csproj|solutionrelative:molels\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303713D4-7DB3-4521-A086-0D6BB9295793}|materials_store.csproj|e:\\csharp\\stroy\\store\\materials_store\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{303713D4-7DB3-4521-A086-0D6BB9295793}|materials_store.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DbControl.cs",
+              "DocumentMoniker": "E:\\csharp\\STROY\\store\\materials_store\\Helpers\\DbControl.cs",
+              "RelativeDocumentMoniker": "Helpers\\DbControl.cs",
+              "ToolTip": "E:\\csharp\\STROY\\store\\materials_store\\Helpers\\DbControl.cs",
+              "RelativeToolTip": "Helpers\\DbControl.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAIwHAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T09:22:01.789Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "App.xaml",
+              "DocumentMoniker": "E:\\csharp\\STROY\\store\\materials_store\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "E:\\csharp\\STROY\\store\\materials_store\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-02T09:30:05.649Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "E:\\csharp\\STROY\\store\\materials_store\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "E:\\csharp\\STROY\\store\\materials_store\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T12:08:58.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "E:\\csharp\\STROY\\store\\materials_store\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "LoginWindow.xaml.cs",
+              "ToolTip": "E:\\csharp\\STROY\\store\\materials_store\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "LoginWindow.xaml.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAIwB4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T12:08:40.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateEditOrdersPage.xaml.cs",
+              "DocumentMoniker": "E:\\csharp\\STROY\\store\\materials_store\\Pages\\CreateEditOrdersPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\CreateEditOrdersPage.xaml.cs",
+              "ToolTip": "E:\\csharp\\STROY\\store\\materials_store\\Pages\\CreateEditOrdersPage.xaml.cs",
+              "RelativeToolTip": "Pages\\CreateEditOrdersPage.xaml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T11:55:39.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CreateEditProductsPage.xaml.cs",
+              "DocumentMoniker": "E:\\csharp\\STROY\\store\\materials_store\\Pages\\CreateEditProductsPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\CreateEditProductsPage.xaml.cs",
+              "ToolTip": "E:\\csharp\\STROY\\store\\materials_store\\Pages\\CreateEditProductsPage.xaml.cs",
+              "RelativeToolTip": "Pages\\CreateEditProductsPage.xaml.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAmwCgAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T10:36:58.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CreateEditProductsPage.xaml",
+              "DocumentMoniker": "E:\\csharp\\STROY\\store\\materials_store\\Pages\\CreateEditProductsPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\CreateEditProductsPage.xaml",
+              "ToolTip": "E:\\csharp\\STROY\\store\\materials_store\\Pages\\CreateEditProductsPage.xaml",
+              "RelativeToolTip": "Pages\\CreateEditProductsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-02T10:36:42.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrdersPage.xaml.cs",
+              "DocumentMoniker": "E:\\csharp\\STROY\\store\\materials_store\\Pages\\OrdersPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\OrdersPage.xaml.cs",
+              "ToolTip": "E:\\csharp\\STROY\\store\\materials_store\\Pages\\OrdersPage.xaml.cs",
+              "RelativeToolTip": "Pages\\OrdersPage.xaml.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAAB4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T10:34:38.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrdersPage.xaml",
+              "DocumentMoniker": "E:\\csharp\\STROY\\store\\materials_store\\Pages\\OrdersPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\OrdersPage.xaml",
+              "ToolTip": "E:\\csharp\\STROY\\store\\materials_store\\Pages\\OrdersPage.xaml",
+              "RelativeToolTip": "Pages\\OrdersPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-02T10:34:08.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "E:\\csharp\\STROY\\store\\materials_store\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "E:\\csharp\\STROY\\store\\materials_store\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-02T10:18:59.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Product.cs",
+              "DocumentMoniker": "E:\\csharp\\STROY\\store\\materials_store\\Molels\\Product.cs",
+              "RelativeDocumentMoniker": "Molels\\Product.cs",
+              "ToolTip": "E:\\csharp\\STROY\\store\\materials_store\\Molels\\Product.cs",
+              "RelativeToolTip": "Molels\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAADCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T10:00:40.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductsPage.xaml.cs",
+              "DocumentMoniker": "E:\\csharp\\STROY\\store\\materials_store\\Pages\\ProductsPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\ProductsPage.xaml.cs",
+              "ToolTip": "E:\\csharp\\STROY\\store\\materials_store\\Pages\\ProductsPage.xaml.cs",
+              "RelativeToolTip": "Pages\\ProductsPage.xaml.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAswDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T09:45:03.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductsPage.xaml",
+              "DocumentMoniker": "E:\\csharp\\STROY\\store\\materials_store\\Pages\\ProductsPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\ProductsPage.xaml",
+              "ToolTip": "E:\\csharp\\STROY\\store\\materials_store\\Pages\\ProductsPage.xaml",
+              "RelativeToolTip": "Pages\\ProductsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-02T09:44:23.367Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
